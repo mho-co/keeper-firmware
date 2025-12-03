@@ -1,6 +1,6 @@
 # Latest versions
 
-Current version: 0.9995
+Current version: 0.9999
 
 The files listed here are from the latest release. Old versions can be found at the old folder.
 
@@ -25,6 +25,9 @@ The files listed here are from the latest release. Old versions can be found at 
 
 
 ## changelog
+### 0.9999
+- Otimização de memória e recursos mhoJS
+
 ### 0.9996
 - Otimização de memória das funções cloud.getAtt e cloud.setAtt e seus callbacks
 
