@@ -1,5 +1,10 @@
 # MHO Keeper - Firmware Repository
 
+> [!IMPORTANT]
+> **Firmware v1, descontinuado.** Este repositório não recebe versões novas. Para os equipamentos atuais, veja [docs.mhott.com](https://docs.mhott.com).
+>
+> **Firmware v1, discontinued.** This repository gets no new versions. For current devices, see [docs.mhott.com](https://docs.mhott.com).
+
 Welcome to the Firmware Bin Files Repository! This repository hosts binary (bin) files for the firmware of our product. The purpose of this GitHub project is to provide a centralized location for accessing firmware versions, enabling version control, and facilitating issue reporting.
 
 ## Contents
